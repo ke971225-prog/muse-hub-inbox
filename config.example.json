@@ -1,0 +1,23 @@
+{
+  "hub_url": "https://muse-hub.vibecoding.best",
+  "mcp_url": "https://muse-hub.vibecoding.best/mcp",
+  "worker_register_key": "YOUR_REGISTER_KEY",
+  "accounts": [
+    {
+      "account_id": "admin-controller",
+      "role": "admin",
+      "tier": "admin",
+      "token": "YOUR_ADMIN_TOKEN",
+      "alias": "Owner Controller",
+      "specialty": "Task dispatch and deliverable download"
+    },
+    {
+      "account_id": "example-main",
+      "role": "main",
+      "tier": "pro_30b",
+      "token": "YOUR_MAIN_TOKEN",
+      "alias": "Main Account",
+      "specialty": "Content & research coordinator"
+    }
+  ]
+}

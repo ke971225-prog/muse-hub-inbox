@@ -1,0 +1,9 @@
+credentials.json
+config.json
+*.db
+*.sqlite
+__pycache__/
+.env
+tunnel.token
+files/
+data/
